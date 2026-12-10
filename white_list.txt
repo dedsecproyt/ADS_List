@@ -1,0 +1,57 @@
+! Google Find My Device
+@@||findmydevice-pa.googleapis.com^$important
+
+! Samsung Smart Hub Apps
+@@||osb-apps-v2.samsungqbe.com^$important
+
+! Samsung Cloud, SmartThings
+@@||lcprd1.samsungcloudsolution.net^$important
+
+! SoundCloud Events Gateway
+@@||eventgateway.soundcloud.com^$important
+
+! SoundCloud Events API
+@@||events-api.soundcloud.com^$important
+
+! Rockstar Online Services
+@@||ros.rockstargames.com^$important
+
+! RAGE Multiplayer
+@@||rgsvc.io^$important
+
+! Epic Games Store
+@@||epicgames.com^$important
+
+! AliExpress Click Links
+@@||s.click.aliexpress.com^$important
+
+! Discord Click Links
+@@||click.discord.com^$important
+
+! Payment Systems
+@@||e-pay.plus^$important
+@@||smart-glocal.com^$important
+
+! Pinterest Short Links
+@@||pin.it^$important
+
+! Whoer IP Check
+@@||whoer.net^$important
+
+! Uployal
+@@||uployal.io^$important
+
+! Meest Post
+@@||meest.com^$important
+
+! Nova Post
+@@||novapost.com^$important
+
+!AyuGram
+@@||ayugram.one^$important
+
+!TikTok CDN
+@@||tiktokcdn-eu.com^$importan
+
+!4PDA
+@@||4pda.to^$importan
